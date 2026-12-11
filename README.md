@@ -2,7 +2,7 @@ Avni Mittal | Portfolio
 
 Personal portfolio website of Avni Mittal, a B.Tech Artificial Intelligence & Machine Learning student at Sage University, Indore, seeking AI/ML and data science internship or entry-level roles.
 
-Live site: https://theavnimittal.github.io
+Live site: https://theavnimittal.github.io/my-portfolio/
 
 About the site
 
